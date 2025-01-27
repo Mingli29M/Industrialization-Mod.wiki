@@ -1,0 +1,1 @@
+This page talk about Resources in the mod Industrialization
